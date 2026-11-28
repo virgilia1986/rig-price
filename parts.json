@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/11/28 03:41",
+  "lastUpdated": "2026/11/29 02:20",
   "parts": [
     {
       "id": "gpu-rtx3060",
@@ -40,7 +40,7 @@
       "badge": "RTX 3080",
       "name": "GeForce RTX 3080 10GB",
       "newPriceRef": 120000,
-      "usedPriceAvg": 69980,
+      "usedPriceAvg": 64980,
       "recommend": "4K本格ゲーミングのエントリーに最適。6万円台半ばで手に入る圧倒的グラフィックスパワー。",
       "mercariQuery": "RTX 3080 10GB",
       "shopQuery": "RTX 3080 10GB"
@@ -95,7 +95,7 @@
       "badge": "RX 6600",
       "name": "Radeon RX 6600 8GB",
       "newPriceRef": 42000,
-      "usedPriceAvg": 34980,
+      "usedPriceAvg": 36852,
       "recommend": "省電力性抜群（TDP 132W）。RTX 3060に迫るフルHD性能を2万円台前半で実現する高効率カード。",
       "mercariQuery": "Radeon RX 6600",
       "shopQuery": "Radeon RX 6600"
@@ -304,7 +304,7 @@
       "badge": "Socket AM4",
       "name": "B550 ATXマザーボード",
       "newPriceRef": 21000,
-      "usedPriceAvg": 17420,
+      "usedPriceAvg": 17160,
       "recommend": "Ryzen 3000/5000シリーズに対応。PCIe 4.0対応M.2スロットを備え、コスパ自作の土台として不動の人気。",
       "mercariQuery": "B550 マザーボード ATX",
       "shopQuery": "B550 マザーボード ATX"
@@ -378,7 +378,7 @@
       "badge": "RTX 4060 Ti",
       "name": "GeForce RTX 4060 Ti 8GB",
       "newPriceRef": 62000,
-      "usedPriceAvg": 59980,
+      "usedPriceAvg": 60980,
       "recommend": "RTX 3070を超える省電力性能と最新機能を搭載。フルHD高リフレッシュレート〜WQHD入門に最適なバランス機。",
       "mercariQuery": "RTX 4060 Ti",
       "shopQuery": "RTX 4060 Ti"
