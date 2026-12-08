@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/08 07:27",
+  "lastUpdated": "2026/12/09 06:07",
   "parts": [
     {
       "id": "gpu-rtx3060",
@@ -29,7 +29,7 @@
       "badge": "RTX 3070",
       "name": "GeForce RTX 3070 8GB",
       "newPriceRef": 85000,
-      "usedPriceAvg": 46980,
+      "usedPriceAvg": 46480,
       "recommend": "前世代最上位のRTX 2080 Tiと同等のパワーを持ち、ApexやVALORANTを240Hz超で張り付かせたい方に最適。",
       "mercariQuery": "RTX 3070 8GB",
       "shopQuery": "RTX 3070 8GB"
@@ -40,7 +40,7 @@
       "badge": "RTX 3080",
       "name": "GeForce RTX 3080 10GB",
       "newPriceRef": 120000,
-      "usedPriceAvg": 59480,
+      "usedPriceAvg": 60480,
       "recommend": "4K本格ゲーミングのエントリーに最適。6万円台半ばで手に入る圧倒的グラフィックスパワー。",
       "mercariQuery": "RTX 3080 10GB",
       "shopQuery": "RTX 3080 10GB"
@@ -106,7 +106,7 @@
       "badge": "RX 6700 XT",
       "name": "Radeon RX 6700 XT 12GB",
       "newPriceRef": 75000,
-      "usedPriceAvg": 43980,
+      "usedPriceAvg": 44480,
       "recommend": "RTX 3060 Tiと同等以上の描画性能と大容量12GB VRAMを両立。WQHD解像度に強い選択肢。",
       "mercariQuery": "Radeon RX 6700 XT",
       "shopQuery": "Radeon RX 6700 XT"
@@ -117,7 +117,7 @@
       "badge": "RTX 4070",
       "name": "GeForce RTX 4070 12GB",
       "newPriceRef": 95000,
-      "usedPriceAvg": 90480,
+      "usedPriceAvg": 89980,
       "recommend": "RTX 3080同等の性能ながら消費電力が激減。長時間のプレイでも部屋が暑くなりにくく、電源要件も緩めなのが最大のメリット。",
       "mercariQuery": "RTX 4070 12GB",
       "shopQuery": "RTX 4070 12GB"
@@ -304,7 +304,7 @@
       "badge": "Socket AM4",
       "name": "B550 ATXマザーボード",
       "newPriceRef": 21000,
-      "usedPriceAvg": 18034,
+      "usedPriceAvg": 18044,
       "recommend": "Ryzen 3000/5000シリーズに対応。PCIe 4.0対応M.2スロットを備え、コスパ自作の土台として不動の人気。",
       "mercariQuery": "B550 マザーボード ATX",
       "shopQuery": "B550 マザーボード ATX"
@@ -378,7 +378,7 @@
       "badge": "RTX 4060 Ti",
       "name": "GeForce RTX 4060 Ti 8GB",
       "newPriceRef": 62000,
-      "usedPriceAvg": 60980,
+      "usedPriceAvg": 59980,
       "recommend": "RTX 3070を超える省電力性能と最新機能を搭載。フルHD高リフレッシュレート〜WQHD入門に最適なバランス機。",
       "mercariQuery": "RTX 4060 Ti",
       "shopQuery": "RTX 4060 Ti"
@@ -389,7 +389,7 @@
       "badge": "RTX 4070 SUPER",
       "name": "GeForce RTX 4070 SUPER 12GB",
       "newPriceRef": 98000,
-      "usedPriceAvg": 99480,
+      "usedPriceAvg": 98980,
       "recommend": "無印4070からCUDAコアが大幅増強され、RTX 3090に迫る描画性能を発揮。WQHD〜4Kゲーミングの最適解。",
       "mercariQuery": "RTX 4070 SUPER",
       "shopQuery": "RTX 4070 SUPER"
