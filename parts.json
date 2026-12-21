@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/21 00:02",
+  "lastUpdated": "2026/12/22 03:35",
   "parts": [
     {
       "id": "gpu-rtx3060",
@@ -95,7 +95,7 @@
       "badge": "RX 6600",
       "name": "Radeon RX 6600 8GB",
       "newPriceRef": 42000,
-      "usedPriceAvg": 33980,
+      "usedPriceAvg": 32480,
       "recommend": "省電力性抜群（TDP 132W）。RTX 3060に迫るフルHD性能を2万円台前半で実現する高効率カード。",
       "mercariQuery": "Radeon RX 6600",
       "shopQuery": "Radeon RX 6600"
@@ -238,7 +238,7 @@
       "badge": "6C / 12T",
       "name": "AMD Ryzen 5 5600X",
       "newPriceRef": 39000,
-      "usedPriceAvg": 23980,
+      "usedPriceAvg": 24480,
       "recommend": "AM4マザーボードをお持ちならこれ一択。圧倒的なワットパフォーマンスとゲームFPSの伸びを体感可能。",
       "mercariQuery": "Ryzen 5 5600X",
       "shopQuery": "Ryzen 5 5600X"
@@ -367,7 +367,7 @@
       "badge": "RTX 4060",
       "name": "GeForce RTX 4060 8GB",
       "newPriceRef": 46000,
-      "usedPriceAvg": 48480,
+      "usedPriceAvg": 49480,
       "recommend": "消費電力わずか115WでDLSS 3（フレーム生成）対応。電気代を抑えつつ最新ゲームをフルHDで快適に遊べる現行定番GPU。",
       "mercariQuery": "RTX 4060 8GB",
       "shopQuery": "RTX 4060 8GB"
@@ -411,7 +411,7 @@
       "badge": "3D V-Cache",
       "name": "AMD Ryzen 7 7800X3D",
       "newPriceRef": 68000,
-      "usedPriceAvg": 48300,
+      "usedPriceAvg": 48600,
       "recommend": "世界最高峰のゲーミング性能を誇るAM5の王道CPU。VALORANTやApex、タルコフで限界までFPSを稼ぎたいならこれ一択。",
       "mercariQuery": "Ryzen 7 7800X3D",
       "shopQuery": "Ryzen 7 7800X3D"
