@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/25 01:06",
+  "lastUpdated": "2026/12/26 01:14",
   "parts": [
     {
       "id": "gpu-rtx3060",
@@ -18,7 +18,7 @@
       "badge": "RTX 3060 Ti",
       "name": "GeForce RTX 3060 Ti 8GB",
       "newPriceRef": 68000,
-      "usedPriceAvg": 44980,
+      "usedPriceAvg": 43480,
       "recommend": "RTX 3070に迫るゲーム性能を誇り、WQHDゲーミングまで幅広くカバーできる高コスパな名機。",
       "mercariQuery": "RTX 3060 Ti",
       "shopQuery": "RTX 3060 Ti"
@@ -40,7 +40,7 @@
       "badge": "RTX 3080",
       "name": "GeForce RTX 3080 10GB",
       "newPriceRef": 120000,
-      "usedPriceAvg": 69980,
+      "usedPriceAvg": 70480,
       "recommend": "4K本格ゲーミングのエントリーに最適。6万円台半ばで手に入る圧倒的グラフィックスパワー。",
       "mercariQuery": "RTX 3080 10GB",
       "shopQuery": "RTX 3080 10GB"
@@ -95,7 +95,7 @@
       "badge": "RX 6600",
       "name": "Radeon RX 6600 8GB",
       "newPriceRef": 42000,
-      "usedPriceAvg": 32980,
+      "usedPriceAvg": 35480,
       "recommend": "省電力性抜群（TDP 132W）。RTX 3060に迫るフルHD性能を2万円台前半で実現する高効率カード。",
       "mercariQuery": "Radeon RX 6600",
       "shopQuery": "Radeon RX 6600"
@@ -106,7 +106,7 @@
       "badge": "RX 6700 XT",
       "name": "Radeon RX 6700 XT 12GB",
       "newPriceRef": 75000,
-      "usedPriceAvg": 44980,
+      "usedPriceAvg": 43980,
       "recommend": "RTX 3060 Tiと同等以上の描画性能と大容量12GB VRAMを両立。WQHD解像度に強い選択肢。",
       "mercariQuery": "Radeon RX 6700 XT",
       "shopQuery": "Radeon RX 6700 XT"
@@ -117,7 +117,7 @@
       "badge": "RTX 4070",
       "name": "GeForce RTX 4070 12GB",
       "newPriceRef": 95000,
-      "usedPriceAvg": 90480,
+      "usedPriceAvg": 89980,
       "recommend": "RTX 3080同等の性能ながら消費電力が激減。長時間のプレイでも部屋が暑くなりにくく、電源要件も緩めなのが最大のメリット。",
       "mercariQuery": "RTX 4070 12GB",
       "shopQuery": "RTX 4070 12GB"
@@ -128,7 +128,7 @@
       "badge": "8C / 16T",
       "name": "Intel Core i7-10700K",
       "newPriceRef": 46000,
-      "usedPriceAvg": 28980,
+      "usedPriceAvg": 27980,
       "recommend": "第9世代以前のLGA1151環境からの乗り換えに最適。8コア16スレッドでゲーム配信も安定。",
       "mercariQuery": "Core i7 10700K",
       "shopQuery": "Core i7 10700K"
@@ -161,7 +161,7 @@
       "badge": "6C / 12T",
       "name": "Intel Core i5-12400F",
       "newPriceRef": 24000,
-      "usedPriceAvg": 24980,
+      "usedPriceAvg": 24625,
       "recommend": "1万円台半ばで組める近代ゲーミングPCの鉄板。低発熱でRTX 3060〜3070の性能を完全に引き出せます。",
       "mercariQuery": "Core i5 12400F",
       "shopQuery": "Core i5 12400F"
@@ -172,7 +172,7 @@
       "badge": "6C / 12T",
       "name": "Intel Core i7-8700K",
       "newPriceRef": 44000,
-      "usedPriceAvg": 14980,
+      "usedPriceAvg": 13980,
       "recommend": "Z370/Z390マザーボードの延命・サブ機用に。Windows 11正式対応CPUの中で最も安価に狙える枠。",
       "mercariQuery": "Core i7 8700K",
       "shopQuery": "Core i7 8700K"
@@ -216,7 +216,7 @@
       "badge": "10C / 16T",
       "name": "Intel Core i5-14400F",
       "newPriceRef": 32000,
-      "usedPriceAvg": 27980,
+      "usedPriceAvg": 26980,
       "recommend": "最新14世代の高コスパモデル。ゲームから普段使いまでマルチにこなせる万能CPUで、ミドルクラス自作の新しい鉄板。",
       "mercariQuery": "Core i5 14400F",
       "shopQuery": "Core i5 14400F"
