@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/26 01:14",
+  "lastUpdated": "2026/12/27 00:31",
   "parts": [
     {
       "id": "gpu-rtx3060",
@@ -18,7 +18,7 @@
       "badge": "RTX 3060 Ti",
       "name": "GeForce RTX 3060 Ti 8GB",
       "newPriceRef": 68000,
-      "usedPriceAvg": 43480,
+      "usedPriceAvg": 42980,
       "recommend": "RTX 3070に迫るゲーム性能を誇り、WQHDゲーミングまで幅広くカバーできる高コスパな名機。",
       "mercariQuery": "RTX 3060 Ti",
       "shopQuery": "RTX 3060 Ti"
@@ -106,7 +106,7 @@
       "badge": "RX 6700 XT",
       "name": "Radeon RX 6700 XT 12GB",
       "newPriceRef": 75000,
-      "usedPriceAvg": 43980,
+      "usedPriceAvg": 44980,
       "recommend": "RTX 3060 Tiと同等以上の描画性能と大容量12GB VRAMを両立。WQHD解像度に強い選択肢。",
       "mercariQuery": "Radeon RX 6700 XT",
       "shopQuery": "Radeon RX 6700 XT"
@@ -117,7 +117,7 @@
       "badge": "RTX 4070",
       "name": "GeForce RTX 4070 12GB",
       "newPriceRef": 95000,
-      "usedPriceAvg": 89980,
+      "usedPriceAvg": 90980,
       "recommend": "RTX 3080同等の性能ながら消費電力が激減。長時間のプレイでも部屋が暑くなりにくく、電源要件も緩めなのが最大のメリット。",
       "mercariQuery": "RTX 4070 12GB",
       "shopQuery": "RTX 4070 12GB"
@@ -304,7 +304,7 @@
       "badge": "Socket AM4",
       "name": "B550 ATXマザーボード",
       "newPriceRef": 21000,
-      "usedPriceAvg": 18210,
+      "usedPriceAvg": 18486,
       "recommend": "Ryzen 3000/5000シリーズに対応。PCIe 4.0対応M.2スロットを備え、コスパ自作の土台として不動の人気。",
       "mercariQuery": "B550 マザーボード ATX",
       "shopQuery": "B550 マザーボード ATX"
@@ -367,7 +367,7 @@
       "badge": "RTX 4060",
       "name": "GeForce RTX 4060 8GB",
       "newPriceRef": 46000,
-      "usedPriceAvg": 48480,
+      "usedPriceAvg": 49480,
       "recommend": "消費電力わずか115WでDLSS 3（フレーム生成）対応。電気代を抑えつつ最新ゲームをフルHDで快適に遊べる現行定番GPU。",
       "mercariQuery": "RTX 4060 8GB",
       "shopQuery": "RTX 4060 8GB"
@@ -378,7 +378,7 @@
       "badge": "RTX 4060 Ti",
       "name": "GeForce RTX 4060 Ti 8GB",
       "newPriceRef": 62000,
-      "usedPriceAvg": 62980,
+      "usedPriceAvg": 59980,
       "recommend": "RTX 3070を超える省電力性能と最新機能を搭載。フルHD高リフレッシュレート〜WQHD入門に最適なバランス機。",
       "mercariQuery": "RTX 4060 Ti",
       "shopQuery": "RTX 4060 Ti"
