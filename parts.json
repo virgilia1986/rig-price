@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/27 00:31",
+  "lastUpdated": "2026/12/28 00:51",
   "parts": [
     {
       "id": "gpu-rtx3060",
@@ -40,7 +40,7 @@
       "badge": "RTX 3080",
       "name": "GeForce RTX 3080 10GB",
       "newPriceRef": 120000,
-      "usedPriceAvg": 70480,
+      "usedPriceAvg": 70980,
       "recommend": "4K本格ゲーミングのエントリーに最適。6万円台半ばで手に入る圧倒的グラフィックスパワー。",
       "mercariQuery": "RTX 3080 10GB",
       "shopQuery": "RTX 3080 10GB"
@@ -161,7 +161,7 @@
       "badge": "6C / 12T",
       "name": "Intel Core i5-12400F",
       "newPriceRef": 24000,
-      "usedPriceAvg": 24625,
+      "usedPriceAvg": 24270,
       "recommend": "1万円台半ばで組める近代ゲーミングPCの鉄板。低発熱でRTX 3060〜3070の性能を完全に引き出せます。",
       "mercariQuery": "Core i5 12400F",
       "shopQuery": "Core i5 12400F"
@@ -304,7 +304,7 @@
       "badge": "Socket AM4",
       "name": "B550 ATXマザーボード",
       "newPriceRef": 21000,
-      "usedPriceAvg": 18486,
+      "usedPriceAvg": 18210,
       "recommend": "Ryzen 3000/5000シリーズに対応。PCIe 4.0対応M.2スロットを備え、コスパ自作の土台として不動の人気。",
       "mercariQuery": "B550 マザーボード ATX",
       "shopQuery": "B550 マザーボード ATX"
